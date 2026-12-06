@@ -95,6 +95,6 @@ python -m http.server 8080
 
 ---
 
-## 📄 开源协议
+##  开源协议
 
 本项目基于 [MIT License](./LICENSE) 开源。
